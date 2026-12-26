@@ -1,4 +1,19 @@
-Sketch Dec 2A V5 is TASK 2 actual code 
-Sketch Dec 2A V6 is a test for task 2 
-Sketch Nov 19 is Project Week 2 Code. 
-TASK1 is the actual Task 1 code. 
+README.md 
+Autonomous Robot Car
+Project Overview
+This repository contains the Arduino source code developed for an autonomous robot car using an Arduino Uno and ATmega328P microcontroller.
+Hardware Components
+- Arduino Uno
+- Infrared sensors
+- HC-SR04 ultrasonic sensor
+- MPU-6050 IMU
+- Rotary encoders
+- Motor driver and DC motors
+- LCD display
+Source Code
+- Line following: TASK1, sketch_nov19c (Project Week 2)
+- Obstacle detection: task3_obstacle_avoidance
+- Rotary encoder: TASK1
+- MPU-6050: sketch_dec2a_v5
+Development Environment
+Arduino IDE
